@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data"
+version = "1.0.0"
+description = "Programmatic access to my data and useful functions for research"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+include = ["data", "data.*", "utils", "utils.*"]
