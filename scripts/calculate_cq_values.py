@@ -11,7 +11,6 @@ import numpy as np
 import scipy.stats as st
 from pandas import DataFrame, Series
 import data.catchment_attributes as attrs
-import data.raw_turb_discharge_data as raw_data
 import data.turb_discharge_components as comp
 
 
